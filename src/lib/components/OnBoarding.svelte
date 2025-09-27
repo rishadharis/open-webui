@@ -47,8 +47,8 @@
 						id="logo"
 						crossorigin="anonymous"
 						src="{WEBUI_BASE_URL}/static/favicon.png"
-						class=" w-6 rounded-full"
-						alt="logo"
+						class=" w-6 rounded-full border-2 border-primary-400 dark:border-primary-600 shadow-lg"
+						alt="Dialogica"
 					/>
 				</div>
 			</div>
@@ -88,7 +88,7 @@
 					<div class="flex flex-col justify-center items-center">
 						<button
 							aria-labelledby="get-started"
-							class="relative z-20 flex p-1 rounded-full bg-white/5 hover:bg-white/10 transition font-medium text-sm"
+							class="relative z-20 flex p-1 rounded-full bg-primary-500/20 hover:bg-primary-500/30 dark:bg-primary-400/20 dark:hover:bg-primary-400/30 transition font-medium text-sm border border-primary-400/30 dark:border-primary-500/30 backdrop-blur-sm"
 							on:click={() => {
 								getStartedHandler();
 							}}

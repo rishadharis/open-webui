@@ -51,6 +51,7 @@
 	import { updated } from '$app/state';
 	import Spinner from '$lib/components/common/Spinner.svelte';
 
+	// Dialogica - Creative AI Chat Platform
 	// handle frontend updates (https://svelte.dev/docs/kit/configuration#version)
 	beforeNavigate(({ willUnload, to }) => {
 		if (updated.current && !willUnload && to?.url) {
@@ -292,7 +293,7 @@
 
 					if ($isLastActiveTab) {
 						if ($settings?.notificationEnabled ?? false) {
-							new Notification(`${title} • Open WebUI`, {
+							new Notification(`${title} • Dialogica`, {
 								body: content,
 								icon: `${WEBUI_BASE_URL}/static/favicon.png`
 							});
@@ -441,7 +442,7 @@
 			if (type === 'message') {
 				if ($isLastActiveTab) {
 					if ($settings?.notificationEnabled ?? false) {
-						new Notification(`${data?.user?.name} (#${event?.channel?.name}) • Open WebUI`, {
+						new Notification(`${data?.user?.name} (#${event?.channel?.name}) • Dialogica`, {
 							body: data?.content,
 							icon: data?.user?.profile_image_url ?? `${WEBUI_BASE_URL}/static/favicon.png`
 						});
@@ -692,15 +693,15 @@
 </script>
 
 <svelte:head>
-	<title>{$WEBUI_NAME}</title>
+	<title>{$WEBUI_NAME} - Dialogica</title>
 	<link crossorigin="anonymous" rel="icon" href="{WEBUI_BASE_URL}/static/favicon.png" />
 
-	<meta name="apple-mobile-web-app-title" content={$WEBUI_NAME} />
-	<meta name="description" content={$WEBUI_NAME} />
+	<meta name="apple-mobile-web-app-title" content="Dialogica" />
+	<meta name="description" content="Dialogica - Creative AI Chat Platform" />
 	<link
 		rel="search"
 		type="application/opensearchdescription+xml"
-		title={$WEBUI_NAME}
+		title="Dialogica"
 		href="/opensearch.xml"
 		crossorigin="use-credentials"
 	/>
@@ -714,15 +715,17 @@
 
 {#if loaded}
 	{#if $isApp}
-		<div class="flex flex-row h-screen">
+		<div class="flex flex-row h-screen bg-gray-50 dark:bg-gray-900">
 			<AppSidebar />
 
-			<div class="w-full flex-1 max-w-[calc(100%-4.5rem)]">
+			<div class="w-full flex-1 max-w-[calc(100%-4.5rem)] bg-white dark:bg-gray-900 border-l border-gray-200 dark:border-gray-800">
 				<slot />
 			</div>
 		</div>
 	{:else}
-		<slot />
+		<div class="bg-gray-50 dark:bg-gray-900 min-h-screen">
+			<slot />
+		</div>
 	{/if}
 {/if}
 

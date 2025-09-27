@@ -1,5 +1,6 @@
 @reference "./tailwind.css";
 
+/* Dialogica Brand Fonts */
 @font-face {
 	font-family: 'Inter';
 	src: url('/assets/fonts/Inter-Variable.ttf');
@@ -28,6 +29,92 @@
 	font-family: 'Vazirmatn';
 	src: url('/assets/fonts/Vazirmatn-Variable.ttf');
 	font-display: swap;
+}
+
+/* Dialogica Display Font - Modern and Friendly */
+@font-face {
+	font-family: 'Dialogica Display';
+	src: url('/assets/fonts/Mona-Sans.woff2');
+	font-weight: 400 700;
+	font-display: swap;
+}
+
+/* Dialogica Brand Colors as CSS Variables */
+:root {
+	--color-primary-50: #fef2f2;
+	--color-primary-100: #fde3e3;
+	--color-primary-200: #fbcdcd;
+	--color-primary-300: #f7a9a9;
+	--color-primary-400: #f17676;
+	--color-primary-500: #e64c4c;
+	--color-primary-600: #d32f2f;
+	--color-primary-700: #b02525;
+	--color-primary-800: #8b1f1f;
+	--color-primary-900: #6e1a1a;
+	--color-primary-950: #571515;
+
+	--color-secondary-50: #f0fdf4;
+	--color-secondary-100: #dcfce7;
+	--color-secondary-200: #bbf7d0;
+	--color-secondary-300: #86efac;
+	--color-secondary-400: #4ade80;
+	--color-secondary-500: #22c55e;
+	--color-secondary-600: #16a34a;
+	--color-secondary-700: #15803d;
+	--color-secondary-800: #166534;
+	--color-secondary-900: #14532d;
+	--color-secondary-950: #052e16;
+
+	--color-accent-50: #fef7ff;
+	--color-accent-100: #fceaff;
+	--color-accent-200: #f9d8ff;
+	--color-accent-300: #f3b8ff;
+	--color-accent-400: #eb8eff;
+	--color-accent-500: #e17aff;
+	--color-accent-600: #d062ff;
+	--color-accent-700: #b84dff;
+	--color-accent-800: #9f3bff;
+	--color-accent-900: #852eff;
+	--color-accent-950: #6b1aff;
+}
+
+/* Dark mode adjustments for Dialogica colors */
+.dark {
+	--color-primary-50: #571515;
+	--color-primary-100: #6e1a1a;
+	--color-primary-200: #8b1f1f;
+	--color-primary-300: #b02525;
+	--color-primary-400: #d32f2f;
+	--color-primary-500: #e64c4c;
+	--color-primary-600: #f17676;
+	--color-primary-700: #fb9b9b;
+	--color-primary-800: #fdbebe;
+	--color-primary-900: #fed7d7;
+	--color-primary-950: #fef2f2;
+
+	--color-secondary-50: #052e16;
+	--color-secondary-100: #14532d;
+	--color-secondary-200: #166534;
+	--color-secondary-300: #15803d;
+	--color-secondary-400: #16a34a;
+	--color-secondary-500: #22c55e;
+	--color-secondary-600: #4ade80;
+	--color-secondary-700: #86efac;
+	--color-secondary-800: #bbf7d0;
+	--color-secondary-900: #dcfce7;
+	--color-secondary-950: #f0fdf4;
+
+	--color-accent-50: #6b1aff;
+	--color-accent-100: #852eff;
+	--color-accent-200: #9f3bff;
+	--color-accent-300: #b84dff;
+	--color-accent-400: #d062ff;
+	--color-accent-500: #e17aff;
+	--color-accent-600: #eb8eff;
+	--color-accent-700: #f3b8ff;
+	--color-accent-800: #f9d8ff;
+	--color-accent-900: #fceaff;
+	--color-accent-950: #fef7ff;
 }
 
 html {
@@ -94,7 +181,74 @@ textarea::placeholder {
 }
 
 .font-primary {
-	font-family: 'Archivo', 'Vazirmatn', sans-serif;
+	font-family: 'Dialogica Display', 'Mona Sans', 'Inter', sans-serif;
+}
+
+.font-display {
+	font-family: 'Dialogica Display', 'Mona Sans', 'Inter', sans-serif;
+}
+
+.font-brand {
+	font-family: 'Dialogica Display', 'Mona Sans', 'Inter', sans-serif;
+	font-weight: 600;
+}
+
+/* Dialogica Component Styles */
+.dialogica-gradient {
+	background: linear-gradient(135deg, #e64c4c 0%, #22c55e 100%);
+}
+
+.dialogica-gradient-text {
+	background: linear-gradient(135deg, #e64c4c 0%, #22c55e 100%);
+	background-clip: text;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+}
+
+.dialogica-card {
+	background: rgba(255, 255, 255, 0.8);
+	backdrop-filter: blur(10px);
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.dark .dialogica-card {
+	background: rgba(23, 23, 23, 0.8);
+	border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dialogica-button-primary {
+	background: linear-gradient(135deg, #e64c4c 0%, #d32f2f 100%);
+	color: white;
+	border: none;
+	padding: 0.5rem 1rem;
+	border-radius: 0.5rem;
+	font-weight: 500;
+	transition: all 0.2s ease;
+	box-shadow: 0 4px 14px rgba(230, 76, 76, 0.3);
+}
+
+.dialogica-button-primary:hover {
+	background: linear-gradient(135deg, #d32f2f 0%, #b02525 100%);
+	box-shadow: 0 6px 20px rgba(230, 76, 76, 0.4);
+	transform: translateY(-1px);
+}
+
+.dialogica-button-secondary {
+	background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+	color: white;
+	border: none;
+	padding: 0.5rem 1rem;
+	border-radius: 0.5rem;
+	font-weight: 500;
+	transition: all 0.2s ease;
+	box-shadow: 0 4px 14px rgba(34, 197, 94, 0.3);
+}
+
+.dialogica-button-secondary:hover {
+	background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+	box-shadow: 0 6px 20px rgba(34, 197, 94, 0.4);
+	transform: translateY(-1px);
 }
 
 .drag-region {

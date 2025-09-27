@@ -80,10 +80,10 @@
 	});
 </script>
 
-<div class="flex flex-col lg:flex-row w-full h-full pb-2 lg:space-x-4">
+<div class="flex flex-col lg:flex-row w-full h-full pb-2 lg:space-x-4 bg-gray-50 dark:bg-gray-900">
 	<div
 		id="admin-settings-tabs-container"
-		class="tabs mx-[16px] lg:mx-0 lg:px-[16px] flex flex-row overflow-x-auto gap-2.5 max-w-full lg:gap-1 lg:flex-col lg:flex-none lg:w-50 dark:text-gray-200 text-sm font-medium text-left scrollbar-none"
+		class="tabs mx-[16px] lg:mx-0 lg:px-[16px] flex flex-row overflow-x-auto gap-2.5 max-w-full lg:gap-1 lg:flex-col lg:flex-none lg:w-50 dark:text-gray-200 text-sm font-medium text-left scrollbar-none bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm rounded-xl p-4 border border-primary-200/30 dark:border-primary-800/30"
 	>
 		<button
 			id="general"
@@ -434,7 +434,7 @@
 	</div>
 
 	<div
-		class="flex-1 mt-3 lg:mt-0 px-[16px] lg:pr-[16px] lg:pl-0 overflow-y-scroll scrollbar-hidden"
+		class="flex-1 mt-3 lg:mt-0 px-[16px] lg:pr-[16px] lg:pl-0 overflow-y-scroll scrollbar-hidden bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm rounded-xl border border-primary-200/30 dark:border-primary-800/30 p-6"
 	>
 		{#if selectedTab === 'general'}
 			<General

@@ -1,6 +1,7 @@
 {
-  "name": "Open WebUI",
-  "short_name": "WebUI",
+  "name": "Dialogica",
+  "short_name": "Dialogica",
+  "description": "Creative AI Chat Platform",
   "icons": [
     {
       "src": "/static/web-app-manifest-192x192.png",
@@ -15,7 +16,9 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff",
-  "display": "standalone"
+  "theme_color": "#e64c4c",
+  "background_color": "#fef2f2",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/"
 }

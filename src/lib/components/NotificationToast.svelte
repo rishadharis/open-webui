@@ -71,7 +71,7 @@
 <!-- svelte-ignore a11y-click-events-have-key-events -->
 <!-- svelte-ignore a11y-no-static-element-interactions -->
 <div
-	class="flex gap-2.5 text-left min-w-[var(--width)] w-full dark:bg-gray-850 dark:text-white bg-white text-black border border-gray-100 dark:border-gray-800 rounded-3xl px-4 py-3.5 cursor-pointer select-none"
+	class="flex gap-2.5 text-left min-w-[var(--width)] w-full dialogica-card rounded-3xl px-4 py-3.5 cursor-pointer select-none border border-primary-200/50 dark:border-primary-800/50 shadow-lg hover:shadow-xl transition-all duration-200 hover:scale-[1.02]"
 	on:dragstart|preventDefault
 	on:pointerdown={onPointerDown}
 	on:pointermove={onPointerMove}
@@ -85,7 +85,7 @@
 	}}
 >
 	<div class="shrink-0 self-top -translate-y-0.5">
-		<img src="{WEBUI_BASE_URL}/static/favicon.png" alt="favicon" class="size-6 rounded-full" />
+		<img src="{WEBUI_BASE_URL}/static/favicon.png" alt="Dialogica" class="size-6 rounded-full border-2 border-primary-200 dark:border-primary-800" />
 	</div>
 
 	<div>
